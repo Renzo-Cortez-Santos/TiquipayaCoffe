@@ -1,0 +1,210 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ENCABEZADO */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #1a120b;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #315b3e; /* Color dorado/café claro */
+    font-weight: bold;
+}
+
+.btn-contacto {
+    background-color: #d5b48c;
+    color: #1a120b;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SECCIÓN HERO (PRINCIPAL) */
+.hero {
+    background-color: #3c2a21;
+    color: #ffffff;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #e5e5e5;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #3c2a21;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* SECCIÓN BENEFICIOS (FLEXBOX) */
+.beneficios {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px 5%;
+    background-color: #f5f2eb;
+    gap: 20px;
+}
+
+.tarjeta-beneficio {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.tarjeta-beneficio h3 {
+    margin-bottom: 15px;
+    color: #3c2a21;
+}
+
+.tarjeta-beneficio p {
+    color: #6f4e37;
+}
+
+/* PIE DE PÁGINA */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1a120b;
+    color: #7f7f7f;
+    font-size: 0.9rem;
+}
+
+/* ==========================================
+   MEDIA QUERY PARA PANTALLAS DE CELULARES 
+   (Se activa en pantallas menores a 768px)
+   ========================================== */
+@media (max-width: 768px) {
+    
+    /* Achicamos el tamaño del título principal para que no ocupe toda la pantalla */
+    .hero-content h1 {
+        font-size: 2rem; 
+        text-align: center;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    /* Centramos el botón en el celular */
+    .hero-content {
+        text-align: center;
+    }
+
+    /* ¡El truco de oro! Cambiamos la dirección de Flexbox. 
+       En lugar de estar en fila (row), las tarjetas se acomodarán una debajo de otra (column) */
+    .beneficios {
+        flex-direction: column;
+        padding: 30px 5%;
+    }
+
+    /* Le damos un ancho completo a cada tarjeta en el celular */
+    .tarjeta-beneficio {
+        width: 100%;
+    }
+    
+    /* Reorganizamos el encabezado para pantallas pequeñas */
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+/* SECCIÓN CONTACTO */
+.contacto {
+    padding: 60px 5%;
+    text-align: center;
+    background-color: #3c2a21;
+    color: #ffffff;
+}
+
+.contacto h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #d5b48c;
+}
+
+.contacto p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #e5e5e5;
+}
+
+/* ESTRUCTURA DEL FORMULARIO */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    margin: 0 auto;
+    gap: 15px; /* Separa los inputs de forma ordenada */
+}
+
+/* DISEÑO DE LOS INPUTS (Cajas de texto) */
+.formulario input {
+    padding: 15px;
+    border: 2px solid #d5b48c;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #f5f2eb;
+    color: #1a120b;
+    outline: none;
+}
+
+.formulario input:focus {
+    border-color: #ffffff; /* Brilla blanco cuando el usuario hace clic */
+}
+
+/* BOTÓN ENVIAR */
+.btn-enviar {
+    background-color: #d5b48c;
+    color: #1a120b;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #bfa17a; /* Se oscurece un poco al pasar el mouse */
+}
+
